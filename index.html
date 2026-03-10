@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SW1 RESTAURANT</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      ref="https://fonts.google.com/share?selection.family=Montserrat:ital,wght@0,100..900;1,100..900 "
+    />
+    <link
+      rel="stylesheet"
+      href="https://www.canva.com/design/DAG7Gqgh3hI/cZ-kI33MAp3L7dRFhzmdkA/view"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"rel="stylesheet"/>
+  </head>
+  <body>
+    <header class="topbar">
+      <nav class="navlinks">
+        <ul class="sidebar">
+          <li onclick=hideSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+          <li><a href="menu.html">MENU</a></li></li>
+          <li><a href="reviews.html">REVIEWS</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li><a class="book-btn" href="book.html"><strong>BOOK NOW</strong></a></li>
+        </ul>
+        <ul>
+          <li><a class="logo" href="index.html"><img src="logosw1.png" alt="SW1-logo" /></a></li>
+          <li class="hideOnMobile"><a href="menu.html">MENU</a></li>
+          <li class="hideOnMobile"><a href="reviews.html">REVIEWS</a></li>
+          <li class="hideOnMobile"><a href="about.html">ABOUT</a></li>
+          <li class="hideOnMobile"><a href="contact.html">CONTACT</a></li>
+          <li class="hideOnMobile"><a class="book-btn" href="book.html"><strong>BOOK NOW</strong></a></li>
+          <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#FFFFFF"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+        </ul>
+      </nav>
+      <script>
+        function showSidebar(){
+          const sidebar =document.querySelector('.sidebar')
+          sidebar.style.display = 'flex'
+        }
+        function hideSidebar(){
+          const sidebar =document.querySelector('.sidebar')
+          sidebar.style.display = 'none'
+        }
+      </script>
+    </header>
+   
+        <div class="chicken">
+            <img src="homepageimg.png" alt="">
+        </div>
+   
+    <section class="three-cards">
+    <div>
+      </div>
+      <div>
+        <a href="contact.html">
+          <div class="card">
+            <div class="card-img"><img src="3boxCimg.png" alt=""></div>
+            <h3>CONTACT</h3></a>
+            <div class="line">Reach out to us for reservations, catering inquiries, or any questions about our menu.</div>
+          </div>
+      </div>
+      
+
+      <div>
+        <a href="about.html">
+          <div class="card middle">
+            <div class="card-img"><img src="3boxLRimg.png" alt=""></div>
+            <h3>LEARN MORE</h3></a>
+            <div class="line">Learn about our menu, our chefs, and the flavors that define our restaurant.</div>
+          </div>
+      </div>
+
+      <div>
+        <a href="menu.html">
+          <div class="card">
+            <div class="card-img"><img src="3boxSPimg.png" alt=""></div>
+            <h3>SPECIAL OCCASIONS</h3></a>
+            <div class="line">Make your next celebration memorable with exceptional food and great company.</div>
+          </div>
+      </div>
+    </section>
+    <section>
+    <footer class="footer-strip">
+        <div class="footer-boxes">
+
+            <div class="footer-box"></div>
+                <div class="footer-box"></div>
+                </div>
+            <div class="footer-icons">
+            <span class="icon"></span>
+            <span class="icon"></span>
+        </div>
+    </footer>
+    </section>
+  </body>
+</html>
